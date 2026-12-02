@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="de-CH" class="no-js">
+<head>
+  <!-- head-shared:start (identical on every page except the path prefix) -->
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    // font preloads only over http(s): file:// blocks crossorigin preloads (console errors)
+    if (location.protocol !== 'file:') ['eb-garamond-500-latin', 'source-sans-3-400-latin'].forEach(function (f) {
+      var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = '';
+      l.href = '../assets/fonts/' + f + '.woff2'; document.head.appendChild(l);
+    });
+  </script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script src="../assets/js/main.js" defer></script>
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="theme-color" content="#004070">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:site_name" content="Peratuso GmbH">
+  <meta property="og:image" content="https://peratuso.ch/assets/img/brand/og-peratuso.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Peratuso GmbH – Treuhand &amp; Immobilien in Eschlikon">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- head-shared:end -->
+  <title>Treuhand Eschlikon: Buchhaltung &amp; Steuern | Peratuso GmbH</title>
+  <meta name="description" content="Treuhand für KMU, Start-ups und Privatpersonen im Hinterthurgau: Buchhaltung, MWST, Lohn, Firmengründung, Nachfolge und Steuererklärung aus einer Hand.">
+  <link rel="canonical" href="https://peratuso.ch/treuhand/">
+  <meta property="og:title" content="Treuhand Eschlikon: Buchhaltung &amp; Steuern">
+  <meta property="og:description" content="Treuhand für KMU, Start-ups und Privatpersonen im Hinterthurgau: Buchhaltung, MWST, Lohn, Firmengründung, Nachfolge und Steuererklärung aus einer Hand.">
+  <meta property="og:url" content="https://peratuso.ch/treuhand/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://peratuso.ch/treuhand/#webpage",
+        "url": "https://peratuso.ch/treuhand/",
+        "name": "Treuhand Eschlikon: Buchhaltung & Steuern | Peratuso GmbH",
+        "description": "Treuhand für KMU, Start-ups und Privatpersonen im Hinterthurgau: Buchhaltung, MWST, Lohn, Firmengründung, Nachfolge und Steuererklärung aus einer Hand.",
+        "inLanguage": "de-CH",
+        "isPartOf": { "@id": "https://peratuso.ch/#website" },
+        "about": { "@id": "https://peratuso.ch/#organization" },
+        "breadcrumb": { "@id": "https://peratuso.ch/treuhand/#breadcrumb" },
+        "hasPart": [
+          { "@id": "https://peratuso.ch/treuhand/#service-buchhaltung" },
+          { "@id": "https://peratuso.ch/treuhand/#service-lohn-hr" },
+          { "@id": "https://peratuso.ch/treuhand/#service-firmengruendung" },
+          { "@id": "https://peratuso.ch/treuhand/#service-nachfolge" },
+          { "@id": "https://peratuso.ch/treuhand/#service-steuerberatung" },
+          { "@id": "https://peratuso.ch/treuhand/#service-privatpersonen" }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://peratuso.ch/treuhand/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://peratuso.ch/" },
+          { "@type": "ListItem", "position": 2, "name": "Treuhand", "item": "https://peratuso.ch/treuhand/" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://peratuso.ch/treuhand/#service-buchhaltung",
+        "url": "https://peratuso.ch/treuhand/#buchhaltung",
+        "name": "Buchhaltung & Unternehmensbegleitung",
+        "serviceType": "Buchhaltung",
+        "category": "Treuhand",
+        "description": "Laufende Finanzbuchhaltung, MWST und Jahresabschluss für KMU im Thurgau – ganz oder teilweise ausgelagert.",
+        "provider": { "@id": "https://peratuso.ch/#organization" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Kanton Thurgau" },
+        "audience": { "@type": "BusinessAudience", "name": "KMU" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://peratuso.ch/treuhand/#service-lohn-hr",
+        "url": "https://peratuso.ch/treuhand/#lohn-hr",
+        "name": "Lohn & HR",
+        "serviceType": "Lohnbuchhaltung",
+        "category": "Treuhand",
+        "description": "Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise für Ihre Mitarbeitenden – sicher und termingerecht.",
+        "provider": { "@id": "https://peratuso.ch/#organization" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Kanton Thurgau" },
+        "audience": { "@type": "BusinessAudience", "name": "KMU" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://peratuso.ch/treuhand/#service-firmengruendung",
+        "url": "https://peratuso.ch/treuhand/#firmengruendung",
+        "name": "Firmengründung & Start-up-Beratung",
+        "serviceType": "Firmengründung",
+        "category": "Treuhand",
+        "description": "Vom ersten Gedanken zur eigenen Firma im Thurgau: Geschäftsmodell, Businessplan, Rechtsform und Gründung.",
+        "provider": { "@id": "https://peratuso.ch/#organization" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Kanton Thurgau" },
+        "audience": { "@type": "Audience", "name": "Gründerinnen und Gründer" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://peratuso.ch/treuhand/#service-nachfolge",
+        "url": "https://peratuso.ch/treuhand/#unternehmensberatung-nachfolge",
+        "name": "Unternehmensberatung & Nachfolge",
+        "serviceType": "Unternehmensberatung",
+        "category": "Treuhand",
+        "description": "Strategie für etablierte KMU und eine geordnete Unternehmensübergabe – inklusive Unternehmensbewertung.",
+        "provider": { "@id": "https://peratuso.ch/#organization" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Kanton Thurgau" },
+        "audience": { "@type": "BusinessAudience", "name": "KMU" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://peratuso.ch/treuhand/#service-steuerberatung",
+        "url": "https://peratuso.ch/treuhand/#steuerberatung",
+        "name": "Steuerberatung",
+        "serviceType": "Steuerberatung",
+        "category": "Treuhand",
+        "description": "Steuerberatung in Eschlikon für Unternehmen: MWST, laufende Steuerfragen und die steuerliche Seite der Nachfolge.",
+        "provider": { "@id": "https://peratuso.ch/#organization" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Kanton Thurgau" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://peratuso.ch/treuhand/#service-privatpersonen",
+        "url": "https://peratuso.ch/treuhand/#privatpersonen",
+        "name": "Treuhand für Privatpersonen",
+        "serviceType": "Steuererklärung für Privatpersonen",
+        "category": "Treuhand",
+        "description": "Steuererklärung ausfüllen lassen in Eschlikon und Umgebung – persönlich, mit einem festen Ansprechpartner.",
+        "provider": { "@id": "https://peratuso.ch/#organization" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Kanton Thurgau" },
+        "audience": { "@type": "PeopleAudience", "name": "Privatpersonen" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<!-- header:start (skip link, icon sprite, info strip, header, mobile menu — shared; per page only aria-current + open menu group differ) -->
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<!-- Icon sprite (Lucide, stroke 1.5) + signet. Signet = always complete: 4 bars + roof + diamond -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="m-signet" viewBox="0 0 822 658">
+    <polygon fill="#9CCCEA" points="331,55 385,1 731,347 677,400"/>
+    <polygon fill="#1EA9DA" points="221,165 275,111 435,271 381,325"/>
+    <polygon fill="#006CB1" points="111,276 164,222 381,438 327,492"/>
+    <polygon fill="#004070" points="0,386 54,332 325,603 271,657"/>
+    <polygon fill="#004070" points="381,438 491,328 822,658 714,658 491,436 435,492"/>
+    <polygon fill="#004070" points="492,550 546,604 492,658 438,604"/>
+  </symbol>
+  <symbol id="m-full" viewBox="0 0 822 658">
+    <polygon points="331,55 385,1 731,347 677,400"/>
+    <polygon points="221,165 275,111 435,271 381,325"/>
+    <polygon points="111,276 164,222 381,438 327,492"/>
+    <polygon points="0,386 54,332 325,603 271,657"/>
+    <polygon points="381,438 491,328 822,658 714,658 491,436 435,492"/>
+    <polygon points="492,550 546,604 492,658 438,604"/>
+  </symbol>
+</svg>
+
+<!-- Info strip (≥ 1200) §1.1 -->
+<aside class="strip" aria-label="Erreichbarkeit">
+  <div class="container strip__in">
+    <p><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span class="num">Telefonisch erreichbar Mo–Fr, 08.00–11.30 und 13.30–17.00 Uhr</span></p>
+    <p class="strip__links">
+      <a href="tel:+41792973637" aria-label="Anrufen: 079 297 36 37"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="num">079 297 36 37</span></a>
+      <a href="mailto:patrik@peratuso.ch"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><span class="tbc" data-tbc="öffentliche E-Mail">patrik@peratuso.ch</span></a>
+    </p>
+  </div>
+</aside>
+
+<!-- Header §1.2 -->
+<header class="header">
+  <div class="container header__in">
+    <a class="logo" href="../" aria-label="Peratuso GmbH – zur Startseite"><img src="../assets/img/brand/logo-breit-540.png" srcset="../assets/img/brand/logo-breit-540.png 540w, ../assets/img/brand/logo-breit-810.png 810w" sizes="(min-width: 1360px) 250px, (min-width: 1200px) 229px, 187px" width="540" height="104" alt="Peratuso GmbH – Treuhand &amp; Immobilien, Eschlikon"></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <ul class="nav__list">
+        <li class="nav__item nav__item--dd">
+          <a class="nav__link" href="../treuhand/" aria-current="page">Treuhand</a>
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="dd-treuhand" aria-label="Untermenü Treuhand öffnen"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></button>
+          <ul class="dd" id="dd-treuhand" hidden>
+            <li><a href="#buchhaltung">Buchhaltung &amp; Unternehmensbegleitung</a></li>
+            <li><a href="#lohn-hr">Lohn &amp; HR</a></li>
+            <li><a href="#firmengruendung">Firmengründung &amp; Start-up-Beratung</a></li>
+            <li><a href="#unternehmensberatung-nachfolge">Unternehmensberatung &amp; Nachfolge</a></li>
+            <li><a href="#steuerberatung">Steuerberatung</a></li>
+            <li><a href="#privatpersonen">Treuhand für Privatpersonen</a></li>
+            <li class="dd__all"><a href="../treuhand/">Alle Treuhand-Leistungen<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--dd">
+          <a class="nav__link" href="../immobilien/">Immobilien</a>
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="dd-immobilien" aria-label="Untermenü Immobilien öffnen"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></button>
+          <ul class="dd dd--immobilien" id="dd-immobilien" hidden>
+            <li><a href="../immobilien/#mietverwaltung">Mietverwaltung</a></li>
+            <li><a href="../immobilien/#bauberatung">Bauberatung</a></li>
+            <li><a href="../immobilien/#immobilienverkauf">Immobilienverkauf</a></li>
+            <li class="dd__all"><a href="../immobilien/">Alle Immobilien-Leistungen<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </li>
+        <li class="nav__item"><a class="nav__link" href="../ueber-uns/">Über uns</a></li>
+        <li class="nav__item"><a class="nav__link" href="../faq/">FAQ</a></li>
+        <li class="nav__item"><a class="nav__link" href="../kontakt/">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <a class="header__tel" href="tel:+41792973637" aria-label="Anrufen: 079 297 36 37"><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="num">079 297 36 37</span></a>
+      <a class="btn btn--primary btn--header" href="../kontakt/#formular">Erstgespräch vereinbaren</a>
+    </div>
+    <div class="header__mobile">
+      <a class="iconbtn" href="tel:+41792973637" aria-label="Anrufen: 079 297 36 37"><svg class="ic ic--20" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg></a>
+      <button class="iconbtn burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <a class="iconbtn burger-nojs" href="#footer" aria-label="Menü: zur Navigation am Seitenende"><span></span><span></span><span></span></a>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu §1.3 -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+  <div class="menu__top">
+    <a href="../" aria-label="Peratuso GmbH – zur Startseite"><img src="../assets/img/brand/logo-breit-540.png" width="540" height="104" alt="Peratuso GmbH – Treuhand &amp; Immobilien, Eschlikon" loading="lazy"></a>
+    <button class="iconbtn menu__close" type="button" aria-label="Menü schliessen"><svg class="ic ic--24" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+  </div>
+  <ul class="menu__list">
+    <li>
+      <div class="menu__row">
+        <a class="menu__link" href="../treuhand/" aria-current="page">Treuhand</a>
+        <button class="iconbtn menu__toggle" type="button" aria-expanded="true" aria-controls="mm-treuhand" aria-label="Untermenü Treuhand öffnen"><svg class="ic ic--20" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></button>
+      </div>
+      <ul class="menu__sub" id="mm-treuhand">
+        <li><a href="#buchhaltung">Buchhaltung &amp; Unternehmensbegleitung</a></li>
+        <li><a href="#lohn-hr">Lohn &amp; HR</a></li>
+        <li><a href="#firmengruendung">Firmengründung &amp; Start-up-Beratung</a></li>
+        <li><a href="#unternehmensberatung-nachfolge">Unternehmensberatung &amp; Nachfolge</a></li>
+        <li><a href="#steuerberatung">Steuerberatung</a></li>
+        <li><a href="#privatpersonen">Treuhand für Privatpersonen</a></li>
+        <li class="menu__all"><a href="../treuhand/">Alle Treuhand-Leistungen</a></li>
+      </ul>
+    </li>
+    <li>
+      <div class="menu__row">
+        <a class="menu__link" href="../immobilien/">Immobilien</a>
+        <button class="iconbtn menu__toggle" type="button" aria-expanded="false" aria-controls="mm-immobilien" aria-label="Untermenü Immobilien öffnen"><svg class="ic ic--20" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></button>
+      </div>
+      <ul class="menu__sub" id="mm-immobilien" hidden>
+        <li><a href="../immobilien/#mietverwaltung">Mietverwaltung</a></li>
+        <li><a href="../immobilien/#bauberatung">Bauberatung</a></li>
+        <li><a href="../immobilien/#immobilienverkauf">Immobilienverkauf</a></li>
+        <li class="menu__all"><a href="../immobilien/">Alle Immobilien-Leistungen</a></li>
+      </ul>
+    </li>
+    <li><a class="menu__link" href="../ueber-uns/">Über uns</a></li>
+    <li><a class="menu__link" href="../faq/">FAQ</a></li>
+    <li><a class="menu__link" href="../kontakt/">Kontakt</a></li>
+  </ul>
+  <div class="menu__cta">
+    <a class="btn btn--primary btn--block" href="../kontakt/#formular">Erstgespräch vereinbaren</a>
+    <a class="btn btn--secondary btn--block" href="tel:+41792973637"><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Anrufen: <span class="num">079 297 36 37</span></a>
+    <p class="menu__hours num"><span>Mo–Fr, 08.00–11.30 und 13.30–17.00 Uhr</span></p>
+  </div>
+</div>
+<!-- header:end -->
+
+<main id="main">
+
+  <!-- Subpage hero, variant A §4.2 -->
+  <section class="phero" aria-labelledby="page-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Brotkrumennavigation">
+        <ol>
+          <li><a href="../">Startseite</a></li>
+          <li><span aria-current="page">Treuhand</span></li>
+        </ol>
+      </nav>
+      <div class="phero__grid">
+        <div class="phero__text">
+          <svg class="orn orn--draw" viewBox="0 0 822 658" aria-hidden="true" focusable="false"><polygon fill="#9CCCEA" points="331,55 385,1 731,347 677,400"/><polygon fill="#1EA9DA" points="221,165 275,111 435,271 381,325"/><polygon fill="#006CB1" points="111,276 164,222 381,438 327,492"/><polygon fill="#004070" points="0,386 54,332 325,603 271,657"/><polygon fill="#004070" points="381,438 491,328 822,658 714,658 491,436 435,492"/><polygon fill="#004070" points="492,550 546,604 492,658 438,604"/></svg>
+          <h1 id="page-title">Treuhand in Eschlikon für Unternehmen und Privatpersonen</h1>
+          <p class="lead">Wir sind Ihr Treuhandbüro für KMU, Gründerinnen und Gründer sowie Privatpersonen im Hinterthurgau und im übrigen Thurgau.</p>
+          <p class="lead">Was Sie selbst erledigen möchten, bleibt bei Ihnen. Den Rest geben Sie ab – und wissen immer, wen Sie anrufen: Patrik Mahler.</p>
+          <div class="btns">
+            <a class="btn btn--primary" href="../kontakt/?thema=treuhand#formular">Erstgespräch vereinbaren</a>
+            <a class="btn btn--secondary" href="tel:+41792973637"><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span><span class="num">079 297 36 37</span> anrufen</span></a>
+          </div>
+        </div>
+        <figure class="phero__media framed mask">
+          <picture>
+            <source type="image/avif" sizes="(min-width: 1264px) 486px, (min-width: 1024px) 38vw, calc(100vw - 40px)" srcset="../assets/img/ai/treuhand-unterlagen-480.avif 480w, ../assets/img/ai/treuhand-unterlagen-640.avif 640w, ../assets/img/ai/treuhand-unterlagen-960.avif 960w, ../assets/img/ai/treuhand-unterlagen-1280.avif 1280w, ../assets/img/ai/treuhand-unterlagen-1600.avif 1600w">
+            <source type="image/webp" sizes="(min-width: 1264px) 486px, (min-width: 1024px) 38vw, calc(100vw - 40px)" srcset="../assets/img/ai/treuhand-unterlagen-480.webp 480w, ../assets/img/ai/treuhand-unterlagen-640.webp 640w, ../assets/img/ai/treuhand-unterlagen-960.webp 960w, ../assets/img/ai/treuhand-unterlagen-1280.webp 1280w, ../assets/img/ai/treuhand-unterlagen-1600.webp 1600w">
+            <img src="../assets/img/ai/treuhand-unterlagen-960.jpg" sizes="(min-width: 1264px) 486px, (min-width: 1024px) 38vw, calc(100vw - 40px)" srcset="../assets/img/ai/treuhand-unterlagen-480.jpg 480w, ../assets/img/ai/treuhand-unterlagen-640.jpg 640w, ../assets/img/ai/treuhand-unterlagen-960.jpg 960w, ../assets/img/ai/treuhand-unterlagen-1280.jpg 1280w, ../assets/img/ai/treuhand-unterlagen-1600.jpg 1600w" width="1600" height="1200" alt="Ordentlich aufgereihte Mappen, ein Notizblock und ein Notizbuch auf einem hellen Holztisch" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leistungen: sticky TOC + expandable tiles §5.3 -->
+  <section class="section" aria-label="Leistungen">
+    <div class="container svcsec__grid">
+      <nav class="toc" aria-labelledby="toc-label">
+        <p class="kicker toc__label" id="toc-label">Leistungen auf dieser Seite</p>
+        <ul>
+          <li><a href="#buchhaltung">Buchhaltung &amp; Unternehmens&shy;begleitung</a></li>
+          <li><a href="#lohn-hr">Lohn &amp; HR</a></li>
+          <li><a href="#firmengruendung">Firmengründung &amp; Start-up-Beratung</a></li>
+          <li><a href="#unternehmensberatung-nachfolge">Unternehmens&shy;beratung &amp; Nachfolge</a></li>
+          <li><a href="#steuerberatung">Steuerberatung</a></li>
+          <li><a href="#privatpersonen">Treuhand für Privatpersonen</a></li>
+        </ul>
+      </nav>
+
+      <div class="svclist">
+
+        <article class="svc svc--treuhand" id="buchhaltung" aria-labelledby="buchhaltung-t">
+          <h2 class="svc__title" id="buchhaltung-t" tabindex="-1">Buchhaltung &amp; Unternehmens&shy;begleitung</h2>
+          <p class="svc__teaser">Laufende Finanzbuchhaltung, MWST und Jahresabschluss für KMU im Thurgau – ganz oder teilweise ausgelagert.</p>
+          <details class="svc__more" open>
+            <summary class="svc__toggle"><span class="svc__lbl svc__lbl--more">Mehr erfahren</span><span class="svc__lbl svc__lbl--less">Weniger anzeigen</span><span class="vh">: Buchhaltung &amp; Unternehmensbegleitung</span><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></summary>
+            <div class="svc__body">
+              <div class="svc__text">
+                <p>Wir führen Ihre Buchhaltung komplett oder nur in den Teilen, die Sie abgeben möchten. Eine zeitnahe Buchhaltung zeigt Ihnen jederzeit, wo Ihr Unternehmen steht. Regelmässige Auswertungen und Kennzahlen geben Ihnen eine verlässliche Grundlage für Entscheidungen. Wir sind bexio-Silberpartner.</p>
+              </div>
+              <div class="svc__aside">
+                <ul class="dlist">
+                  <li>Laufende Finanzbuchhaltung</li>
+                  <li>MWST-Abrechnungen</li>
+                  <li>Jahresabschluss</li>
+                  <li>Auswertungen und Kennzahlen</li>
+                  <li>Komplette Übernahme oder punktuelle Unterstützung</li>
+                </ul>
+              </div>
+              <div class="svc__foot">
+                <p class="svc__related">Passend dazu: <a href="#lohn-hr">Lohnbuchhaltung</a> · <a href="#steuerberatung">Steuerberatung</a></p>
+                <a class="btn btn--primary btn--sm" href="../kontakt/?thema=buchhaltung#formular">Anfrage stellen<span class="vh"> zu Buchhaltung &amp; Unternehmensbegleitung</span></a>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <article class="svc svc--treuhand" id="lohn-hr" aria-labelledby="lohn-hr-t">
+          <h2 class="svc__title" id="lohn-hr-t" tabindex="-1">Lohn &amp; HR</h2>
+          <p class="svc__teaser">Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise für Ihre Mitarbeitenden – sicher und termingerecht.</p>
+          <details class="svc__more" open>
+            <summary class="svc__toggle"><span class="svc__lbl svc__lbl--more">Mehr erfahren</span><span class="svc__lbl svc__lbl--less">Weniger anzeigen</span><span class="vh">: Lohn &amp; HR</span><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></summary>
+            <div class="svc__body">
+              <div class="svc__text">
+                <p><span class="tbc" data-tbc="Leistungsumfang Lohn – Sozialversicherungsmeldungen, Quellensteuer, Lohnausweise, Überwachung gesetzlicher Änderungen; Quelle bisher nur alte Website">Wir übernehmen Ihre Lohnadministration – von der monatlichen Lohnabrechnung bis zum Lohnausweis, inklusive Meldungen an die Sozialversicherungen und Quellensteuer. Gesetzliche Änderungen behalten wir im Blick.</span> Ihre Mitarbeitenden erhalten pünktlich korrekte Abrechnungen, Sie gewinnen Zeit fürs Kerngeschäft.</p>
+              </div>
+              <div class="svc__aside">
+                <ul class="dlist">
+                  <li>Monatliche Lohnabrechnung</li>
+                  <li>Meldungen an die Sozialversicherungen</li>
+                  <li>Quellensteuerabrechnung</li>
+                  <li>Jährliche Lohnausweise</li>
+                  <!-- LOHNSOFTWARE [bestätigen, Fragebogen Q6]: remove this single <li> if Patrik no longer offers it -->
+                  <li class="dlist__lohnsoftware"><span class="tbc" data-tbc="Lohnsoftware noch im Angebot? Name? «bis 29 Mitarbeitende» korrekt? – Fragebogen Q6">Eigene Lohnsoftware für KMU bis 29 Mitarbeitende: Einführung, Schulung und Support</span></li>
+                </ul>
+              </div>
+              <div class="svc__foot">
+                <p class="svc__related">Passend dazu: <a href="#buchhaltung">Buchhaltung und MWST</a></p>
+                <a class="btn btn--primary btn--sm" href="../kontakt/?thema=lohn-hr#formular">Anfrage stellen<span class="vh"> zu Lohn &amp; HR</span></a>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <article class="svc svc--treuhand" id="firmengruendung" aria-labelledby="firmengruendung-t">
+          <h2 class="svc__title" id="firmengruendung-t" tabindex="-1">Firmengründung &amp; Start-up-Beratung</h2>
+          <p class="svc__teaser">Vom ersten Gedanken zur eigenen Firma im Thurgau: Geschäftsmodell, Businessplan, Rechtsform und Gründung.</p>
+          <details class="svc__more" open>
+            <summary class="svc__toggle"><span class="svc__lbl svc__lbl--more">Mehr erfahren</span><span class="svc__lbl svc__lbl--less">Weniger anzeigen</span><span class="vh">: Firmengründung &amp; Start-up-Beratung</span><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></summary>
+            <div class="svc__body">
+              <div class="svc__text">
+                <p>Gründerinnen und Gründer begleiten wir von der Geschäftsidee bis zur eingetragenen Firma. Trägt die Idee? Passt eine Einzelfirma, eine GmbH oder eine AG? Was braucht es bis zum Eintrag im Handelsregister? Wir klären das Schritt für Schritt mit Ihnen und erarbeiten einen tragfähigen Businessplan. Nach dem Start führen wir auf Wunsch auch Ihre Buchhaltung.</p>
+              </div>
+              <div class="svc__aside">
+                <ul class="dlist">
+                  <li>Geschäftsmodell und Businessplan</li>
+                  <li>Wahl der passenden Rechtsform</li>
+                  <li>Begleitung bei der Gründung</li>
+                  <li>Buchhaltung ab dem ersten Geschäftsjahr</li>
+                </ul>
+              </div>
+              <div class="svc__foot">
+                <p class="svc__related">Passend dazu: <a href="#buchhaltung">Laufende Buchhaltung nach der Gründung</a> · <a href="../faq/#gmbh-gruenden">Was braucht es für eine GmbH?</a></p>
+                <a class="btn btn--primary btn--sm" href="../kontakt/?thema=firmengruendung#formular">Anfrage stellen<span class="vh"> zu Firmengründung &amp; Start-up-Beratung</span></a>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <article class="svc svc--treuhand" id="unternehmensberatung-nachfolge" aria-labelledby="unternehmensberatung-nachfolge-t">
+          <h2 class="svc__title" id="unternehmensberatung-nachfolge-t" tabindex="-1">Unternehmens&shy;beratung &amp; Nachfolge</h2>
+          <p class="svc__teaser">Strategie für etablierte KMU und eine geordnete Unternehmensübergabe – inklusive Unternehmensbewertung.</p>
+          <details class="svc__more" open>
+            <summary class="svc__toggle"><span class="svc__lbl svc__lbl--more">Mehr erfahren</span><span class="svc__lbl svc__lbl--less">Weniger anzeigen</span><span class="vh">: Unternehmensberatung &amp; Nachfolge</span><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></summary>
+            <div class="svc__body">
+              <div class="svc__text">
+                <p>Inhaberinnen und Inhaber in der Ostschweiz beraten wir bei der Weiterentwicklung ihrer Firma. Gemeinsam schauen wir, wo das Unternehmen steht und wo ungenutztes Potenzial liegt. Ein Schwerpunkt ist die Nachfolge: Wir bereiten die Übergabe sorgfältig vor – in der Familie oder extern – und ermitteln einen fairen Unternehmenswert.</p>
+              </div>
+              <div class="svc__aside">
+                <ul class="dlist">
+                  <li>Strategie und Optimierungspotenziale</li>
+                  <li>Nachfolgeplanung und Unternehmensübergabe</li>
+                  <li>Unternehmensbewertung</li>
+                  <li>Begleitung bis zur Übergabe</li>
+                </ul>
+              </div>
+              <div class="svc__foot">
+                <p class="svc__related">Passend dazu: <a href="#steuerberatung">Steuerliche Gestaltung der Nachfolge</a> · <a href="../immobilien/#immobilienverkauf">Immobilienverkauf</a></p>
+                <a class="btn btn--primary btn--sm" href="../kontakt/?thema=unternehmensberatung-nachfolge#formular">Anfrage stellen<span class="vh"> zu Unternehmensberatung &amp; Nachfolge</span></a>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <article class="svc svc--treuhand" id="steuerberatung" aria-labelledby="steuerberatung-t">
+          <h2 class="svc__title" id="steuerberatung-t" tabindex="-1">Steuerberatung</h2>
+          <p class="svc__teaser">Steuerberatung in Eschlikon für Unternehmen: MWST, laufende Steuerfragen und die steuerliche Seite der Nachfolge.</p>
+          <details class="svc__more" open>
+            <summary class="svc__toggle"><span class="svc__lbl svc__lbl--more">Mehr erfahren</span><span class="svc__lbl svc__lbl--less">Weniger anzeigen</span><span class="vh">: Steuerberatung</span><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></summary>
+            <div class="svc__body">
+              <div class="svc__text">
+                <p>In Steuerfragen beraten wir Ihr Unternehmen, damit Sie keine Fristen verpassen und keine Möglichkeiten verschenken. <span class="tbc" data-tbc="Überwachung der Steuertermine">Wir beantworten Ihre Fragen zur MWST und behalten die Steuertermine für Sie im Blick.</span> <span class="tbc" data-tbc="Umfang der Steuerberatung – z. B. Steuererklärungen für Unternehmen, Steuerplanung? Fragebogen Q8">Steht eine Nachfolge an, planen wir die Übergabe auch steuerlich.</span></p>
+              </div>
+              <div class="svc__aside">
+                <ul class="dlist">
+                  <li><span class="tbc" data-tbc="Umfang">Steuerfragen für Unternehmen</span></li>
+                  <li>MWST</li>
+                  <li>Steuerlich durchdachte Gestaltung der Nachfolge</li>
+                </ul>
+              </div>
+              <div class="svc__foot">
+                <p class="svc__related">Passend dazu: <a href="#privatpersonen">Steuererklärung für Privatpersonen</a></p>
+                <a class="btn btn--primary btn--sm" href="../kontakt/?thema=steuerberatung#formular">Anfrage stellen<span class="vh"> zu Steuerberatung</span></a>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <article class="svc svc--treuhand" id="privatpersonen" aria-labelledby="privatpersonen-t">
+          <h2 class="svc__title" id="privatpersonen-t" tabindex="-1">Treuhand für Privatpersonen</h2>
+          <p class="svc__teaser">Steuererklärung ausfüllen lassen in Eschlikon und Umgebung – persönlich, mit einem festen Ansprechpartner.</p>
+          <details class="svc__more" open>
+            <summary class="svc__toggle"><span class="svc__lbl svc__lbl--more">Mehr erfahren</span><span class="svc__lbl svc__lbl--less">Weniger anzeigen</span><span class="vh">: Treuhand für Privatpersonen</span><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></summary>
+            <div class="svc__body">
+              <div class="svc__text">
+                <p>Sie geben uns Ihre Unterlagen, wir erstellen Ihre Steuererklärung und klären offene Punkte persönlich mit Ihnen. <span class="tbc" data-tbc="Nachlassregelung aktiv angeboten? Fragebogen Q7 – sonst Satz und Bullet streichen">Ist ein Nachlass zu regeln, begleiten wir Sie durch die nötigen Schritte.</span></p>
+              </div>
+              <div class="svc__aside">
+                <ul class="dlist">
+                  <li>Steuererklärung für Privatpersonen</li>
+                  <li><span class="tbc" data-tbc="Nachlassregelung, Fragebogen Q7">Nachlassregelung</span></li>
+                  <li><span class="tbc" data-tbc="weitere Leistungen für Privatpersonen? Fragebogen Q8">Persönliche Beratung in Finanzfragen</span></li>
+                </ul>
+              </div>
+              <div class="svc__foot">
+                <p class="svc__related">Passend dazu: <a href="../faq/#unterlagen-steuererklaerung">Welche Unterlagen brauche ich für die Steuererklärung?</a> · <a href="#steuerberatung">Steuerberatung für Unternehmen</a></p>
+                <a class="btn btn--primary btn--sm" href="../kontakt/?thema=privatpersonen#formular">Anfrage stellen<span class="vh"> zu Treuhand für Privatpersonen</span></a>
+              </div>
+            </div>
+          </details>
+        </article>
+        <!-- Collapse before first paint (no CLS): keep only the targeted tile open. Without JS every tile stays open. -->
+        <script>(function(){var h=decodeURIComponent(location.hash.slice(1)),d=document.querySelectorAll('.svc__more');for(var i=0;i<d.length;i++){if(d[i].parentNode.id!==h)d[i].removeAttribute('open');}})();</script>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Warum Peratuso §7.3 -->
+  <section class="section section--surface" aria-labelledby="warum-title">
+    <div class="container">
+      <header class="sechead">
+        <svg class="orn" aria-hidden="true" focusable="false"><use href="#m-signet"/></svg>
+        <h2 id="warum-title">Warum Peratuso</h2>
+      </header>
+      <ul class="usp">
+        <li>
+          <h3>Ein Ansprechpartner für alles</h3>
+          <p>Sie sprechen immer mit Patrik Mahler. Er kennt Ihre Buchhaltung, Ihre Fristen und Ihre Pläne – Sie müssen nichts zweimal erklären.</p>
+        </li>
+        <li>
+          <h3>Treuhand und Immobilien aus einer Hand</h3>
+          <p>Besitzen Sie auch eine Liegenschaft, betreuen wir Vermietung, Bauvorhaben oder Verkauf gleich mit. <a href="../immobilien/">Zu den Immobilien-Leistungen</a></p>
+        </li>
+        <li>
+          <h3>Erreichbar in Eschlikon</h3>
+          <p>Sitz am Flurweg 3 in Eschlikon, telefonisch erreichbar von Montag bis Freitag.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- So läuft die Zusammenarbeit §7.4 -->
+  <section class="section" aria-labelledby="ablauf-title">
+    <div class="container">
+      <header class="sechead">
+        <svg class="orn" aria-hidden="true" focusable="false"><use href="#m-signet"/></svg>
+        <p class="kicker">Ablauf</p>
+        <h2 id="ablauf-title">So läuft die Zusammenarbeit</h2>
+      </header>
+      <ol class="steps tbc" data-tbc="Ablauf mit Patrik – Offerte vor Beginn?">
+        <li><span class="steps__n" aria-hidden="true">1</span><div><h3>Erstgespräch</h3><p>Sie schildern Ihr Anliegen am Telefon oder in einem persönlichen Gespräch. Das ist unverbindlich.</p></div></li>
+        <li><span class="steps__n" aria-hidden="true">2</span><div><h3>Vorschlag und Offerte</h3><p>Sie erhalten einen klaren Vorschlag, welche Aufgaben wir übernehmen, und eine Offerte dazu.</p></div></li>
+        <li><span class="steps__n" aria-hidden="true">3</span><div><h3>Betreuung</h3><p>Wir legen los, und Patrik Mahler bleibt Ihr fester Ansprechpartner – Monat für Monat und Jahr für Jahr.</p></div></li>
+      </ol>
+      <p class="steps__faq">Fragen zu Kosten und Ablauf? <a href="../faq/">Antworten in den häufigen Fragen</a></p>
+    </div>
+  </section>
+
+  <!-- CTA band §9.6 (Treuhand) -->
+  <section class="ctaband" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="ctaband__card">
+        <div class="ctaband__main">
+          <svg class="orn" aria-hidden="true" focusable="false"><use href="#m-signet"/></svg>
+          <h2 id="cta-title">Erstgespräch vereinbaren</h2>
+          <p class="lead ctaband__text">Buchhaltung, Löhne oder Steuern abgeben? Im Erstgespräch klären wir, was Sie selbst behalten und was wir übernehmen.</p>
+        </div>
+        <div class="ctaband__actions">
+          <a class="btn btn--primary btn--block" href="../kontakt/?thema=treuhand#formular">Erstgespräch vereinbaren</a>
+          <a class="btn btn--secondary btn--block" href="tel:+41792973637"><svg class="ic ic--18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span><span class="num">079 297 36 37</span> anrufen</span></a>
+          <p class="ctaband__hours"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span class="num">Telefonisch erreichbar Mo–Fr, 08.00–11.30 und 13.30–17.00 Uhr</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- footer:start (footer + mobile booking bar — shared) -->
+<footer class="footer" id="footer">
+  <div class="container footer__top">
+    <div class="footer__nap">
+      <img src="../assets/img/brand/logo-breit-540.png" width="540" height="104" alt="Peratuso GmbH – Treuhand &amp; Immobilien, Eschlikon" loading="lazy">
+      <address>
+        <span>Peratuso GmbH</span>
+        <span>Flurweg 3</span>
+        <span class="num">8360 Eschlikon</span>
+        <a href="tel:+41792973637" class="num">079 297 36 37</a>
+        <a href="mailto:patrik@peratuso.ch"><span class="tbc" data-tbc="öffentliche E-Mail">patrik@peratuso.ch</span></a>
+      </address>
+      <p class="footer__hours num"><span>Telefonisch erreichbar: Mo–Fr, 08.00–11.30 und 13.30–17.00 Uhr</span></p>
+    </div>
+    <nav class="footer__col footer__col--treuhand" aria-label="Treuhand">
+      <p class="footer__h">Treuhand</p>
+      <ul>
+        <li><a href="#buchhaltung">Buchhaltung &amp; Unternehmensbegleitung</a></li>
+        <li><a href="#lohn-hr">Lohn &amp; HR</a></li>
+        <li><a href="#firmengruendung">Firmengründung &amp; Start-up-Beratung</a></li>
+        <li><a href="#unternehmensberatung-nachfolge">Unternehmensberatung &amp; Nachfolge</a></li>
+        <li><a href="#steuerberatung">Steuerberatung</a></li>
+        <li><a href="#privatpersonen">Treuhand für Privatpersonen</a></li>
+      </ul>
+    </nav>
+    <nav class="footer__col footer__col--immobilien" aria-label="Immobilien">
+      <p class="footer__h">Immobilien</p>
+      <ul>
+        <li><a href="../immobilien/#mietverwaltung">Mietverwaltung</a></li>
+        <li><a href="../immobilien/#bauberatung">Bauberatung</a></li>
+        <li><a href="../immobilien/#immobilienverkauf">Immobilienverkauf</a></li>
+      </ul>
+    </nav>
+    <nav class="footer__col footer__col--firma" aria-label="Firma">
+      <p class="footer__h">Firma</p>
+      <ul>
+        <li><a href="../ueber-uns/">Über uns</a></li>
+        <li><a href="../faq/">Häufige Fragen</a></li>
+        <li><a href="../kontakt/">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container">
+    <div class="footer__bottom">
+      <ul>
+        <li><span class="num">© 2026 Peratuso GmbH</span></li>
+        <li><a href="../impressum/">Impressum</a></li>
+        <li><a href="../datenschutz/">Datenschutz</a></li>
+      </ul>
+      <p>Diese Website verwendet keine Cookies.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile booking bar §1.4 -->
+<aside class="bookbar" id="bookbar" aria-label="Schnellkontakt">
+  <a class="iconbtn iconbtn--52" href="tel:+41792973637" aria-label="Anrufen: 079 297 36 37"><svg class="ic ic--20" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg></a>
+  <a class="btn btn--primary bookbar__btn" href="../kontakt/#formular">Erstgespräch vereinbaren</a>
+</aside>
+<!-- footer:end -->
+</body>
+</html>

@@ -1,0 +1,273 @@
+/* =========================================================================
+   Peratuso GmbH — design tokens (Stage 3 build)
+   Style: classic-trust (chosen 18.11.2026). Derived 1:1 from
+   1-pitch/styles/classic-trust/style.css + design.md + motion.md.
+   Single source of truth: components use these variables only — no raw hex,
+   px font sizes or durations in component CSS.
+   Website: assets/css/tokens.css (loaded first, then main.css).
+   ========================================================================= */
+
+/* -------------------------------------------------------------------------
+   1. Fonts — self-hosted WOFF2, no Google Fonts CDN, font-display: swap.
+   Files go to assets/fonts/ (developer downloads them, licence OFL 1.1 →
+   also place OFL.txt in assets/fonts/). Source: Fontsource or
+   google-webfonts-helper, static (non-variable) cuts, rename to exactly
+   these names:
+
+     eb-garamond-500-latin.woff2        <- PRELOAD (H1/H2 above the fold)
+     eb-garamond-500-latin-ext.woff2
+     eb-garamond-600-latin.woff2
+     eb-garamond-600-latin-ext.woff2
+     source-sans-3-400-latin.woff2
+     source-sans-3-400-latin-ext.woff2
+     source-sans-3-600-latin.woff2
+     source-sans-3-600-latin-ext.woff2
+
+   8 files, 4 faces. No italics (do not use <em>/<i> styling in content;
+   emphasise with 600). The latin subset covers ä ö ü Ä Ö Ü « » – · ’ €.
+   latin-ext is split off via unicode-range, so browsers only download it
+   when such a character is actually rendered (e.g. a name like «Čech»
+   typed into the form) — normal pages load 4 small files.
+
+   <head> (every page, before tokens.css):
+   <link rel="preload" href="/assets/fonts/eb-garamond-500-latin.woff2"
+         as="font" type="font/woff2" crossorigin>
+   ------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal; font-weight: 500; font-display: swap;
+  src: url("../fonts/eb-garamond-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal; font-weight: 500; font-display: swap;
+  src: url("../fonts/eb-garamond-500-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal; font-weight: 600; font-display: swap;
+  src: url("../fonts/eb-garamond-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal; font-weight: 600; font-display: swap;
+  src: url("../fonts/eb-garamond-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/source-sans-3-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/source-sans-3-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal; font-weight: 600; font-display: swap;
+  src: url("../fonts/source-sans-3-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal; font-weight: 600; font-display: swap;
+  src: url("../fonts/source-sans-3-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* -------------------------------------------------------------------------
+   2. Breakpoints (reference — custom properties cannot be used inside
+   @media; write these literal values, mobile first, min-width):
+     sm   640px   buttons side by side, form rows 2 columns
+     md   768px   2-column tile grids, ornament 40×32
+     lg   1024px  12-column grid, hero/contact/FAQ/legal 2-column layouts
+     nav  1200px  desktop header (info strip + full nav + dropdowns);
+                  below: mobile header + burger + sticky booking bar
+     xl   1360px  phone link appears in the desktop header
+   (Deviation from the pitch, which switched the header at 1024: the build
+   nav has 5 items + 2 dropdown toggles and does not fit below 1200.)
+   ------------------------------------------------------------------------- */
+
+:root {
+  /* 3. Colour — brand (logo colours) */
+  --c-navy: #004070;        /* headings, primary button, info strip, Treuhand accent */
+  --c-navy-dark: #00335A;   /* primary hover */
+  --c-blue: #006CB1;        /* links, focus ring, kickers, Immobilien accent */
+  --c-cyan: #1EA9DA;        /* decorative only (signet), NEVER text */
+  --c-sky: #9CCCEA;         /* decorative; as text only on navy */
+
+  /* Colour — neutrals */
+  --c-ink: #1C2B3A;         /* body text */
+  --c-muted: #52606D;       /* secondary text */
+  --c-line: #D6DEE6;        /* card borders, dividers (decorative, non-text) */
+  --c-field: #7A8794;       /* form field + checkbox borders (3.7:1 on white, ≥3:1 UI) */
+  --c-bg: #FFFFFF;
+  --c-surface: #F4F7FA;     /* hero, CTA band, contact, alternating sections */
+  --c-surface-2: #E9EFF5;   /* photo/portrait placeholder fill, bullet panel */
+  --c-watermark: #E3EAF1;   /* monochrome full signet in the Home hero corner */
+  --c-error: #B42318;
+  --c-error-bg: #FDF2F1;
+  --c-success: #146C43;
+  --c-white: #FFFFFF;
+  --veil: 244, 247, 250;    /* --c-surface as an RGB tuple for the hero veil */
+
+  /* Contrast-checked text pairs (WCAG 2.1 AA ≥ 4.5:1, sRGB relative luminance)
+     ink    on bg 14.5 · surface 13.6 · surface-2 12.5
+     navy   on bg 10.7 · surface 9.9  · surface-2 9.2
+     muted  on bg 6.5  · surface 6.0  · surface-2 5.6
+     blue   on bg 5.6  · surface 5.2  · surface-2 4.8
+     white  on navy 10.7 · navy-dark 12.9 · blue 5.6
+     sky    on navy 6.2  · navy-dark 7.5
+     error  on bg 6.5 · error-bg 6.0   success on bg 6.4 · surface 6.0
+     NOT for text: cyan on anything light (2.7), sky on white (1.6),
+     line/field/watermark (UI or decoration only).
+     The Home hero veil keeps every hero text ≥ 5.05:1 (motion.md checks). */
+
+  /* 4. Typography */
+  --ff-head: "EB Garamond", Garamond, "Times New Roman", serif;
+  --ff-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+
+  --fs-h1: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);         /* 36 → 56  Home H1 */
+  --fs-h1-sub: clamp(2rem, 1.6rem + 1.6vw, 3rem);          /* 32 → 48  subpage H1 */
+  --fs-h2: clamp(1.875rem, 1.5rem + 1.5vw, 2.625rem);      /* 30 → 42  section H2 */
+  --fs-h3: clamp(1.5rem, 1.33rem + 0.7vw, 1.75rem);        /* 24 → 28  group H3, legal H2 */
+  --fs-svc: clamp(1.375rem, 1.2rem + 0.6vw, 1.625rem);     /* 22 → 26  service title (H2 in expandable tile) */
+  --fs-tile: 1.375rem;                                      /* 22       compact tile title, card titles */
+  --fs-q: clamp(1.1875rem, 1.1rem + 0.3vw, 1.375rem);      /* 19 → 22  FAQ question */
+  --fs-step: 2.5rem;                                        /* 40       step numerals (Garamond, lining) */
+  --fs-menu: 1.75rem;                                       /* 28       mobile menu links (Garamond) */
+  --fs-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);      /* 17 → 20 */
+  --fs-body: 1.0625rem;                                     /* 17 */
+  --fs-ui: 1rem;                                            /* 16  nav, buttons, tile text */
+  --fs-small: 0.9375rem;                                    /* 15  bullets, breadcrumb, footer */
+  --fs-xs: 0.875rem;                                        /* 14  strip, errors, notes */
+  --fs-kicker: 0.8125rem;                                   /* 13  uppercase kicker, map attribution */
+
+  --fw-head: 500;            /* EB Garamond headings */
+  --fw-head-strong: 600;     /* EB Garamond tile/card titles */
+  --fw-body: 400;
+  --fw-strong: 600;
+
+  --lh-h1: 1.12;
+  --lh-head: 1.15;
+  --lh-title: 1.2;           /* tile/card titles */
+  --lh-tight: 1.3;           /* UI labels, summaries */
+  --lh-text: 1.55;           /* tile text, lead */
+  --lh-body: 1.6;
+  --lh-legal: 1.65;
+  --ls-kicker: 0.12em;
+  --ls-btn: 0.01em;
+
+  --measure: 68ch;           /* running text */
+  --measure-lead: 58ch;
+  --measure-legal: 72ch;
+
+  /* 5. Spacing (4-pt scale, from the pitch) */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 40px; --sp-8: 48px; --sp-9: 64px; --sp-10: 72px;
+  --sp-11: 96px; --sp-12: 128px;
+  --section-y: clamp(64px, 40px + 5vw, 112px);       /* 64 mobile → 112 desktop */
+  --section-y-sm: clamp(48px, 32px + 3vw, 72px);     /* compact sections (legal, FAQ groups) */
+
+  /* 6. Layout */
+  --container: 1200px;
+  --container-text: 880px;   /* single-column text pages without sidebar */
+  --gutter: 24px;            /* 12-col gap from 1024 */
+  --pad-x: clamp(20px, 4vw, 40px);
+  --header-h: 64px;          /* 88px from 1200, see below */
+  --strip-h: 36px;           /* desktop only */
+  --bookbar-h: 76px;         /* body padding-bottom below 1200 */
+  --anchor-offset: calc(var(--header-h) + 24px);   /* scroll-margin-top for anchors */
+
+  /* 7. Shape & depth (classic = nearly square) */
+  --r-sm: 2px;
+  --r-md: 4px;
+  --bw: 1px;                 /* default border */
+  --bw-strong: 1.5px;        /* buttons, checkbox */
+  --bw-accent: 3px;          /* tile/card top accent, person panel left */
+  --sh-sm: 0 1px 2px rgba(0, 32, 64, .06), 0 1px 3px rgba(0, 32, 64, .08);
+  --sh-md: 0 6px 20px rgba(0, 32, 64, .10);
+  --sh-bar: 0 10px 30px rgba(0, 32, 64, .10);
+  --frame-offset: 16px;      /* offset frame behind images/portraits */
+
+  /* 8. Focus */
+  --focus: 2px solid var(--c-blue);
+  --focus-inverse: 2px solid var(--c-white);   /* on navy (strip, primary button with dark bg) */
+  --focus-offset: 2px;
+  --ring-target: 0 0 0 2px var(--c-blue);      /* service tile when targeted by #anchor */
+
+  /* 9. Sizes */
+  --tap: 44px;               /* minimum touch target */
+  --btn-h: 52px;
+  --btn-h-header: 48px;
+  --field-h: 52px;
+  --orn-w: 33px;  --orn-h: 26px;     /* ornament (full signet) mobile; 40×32 from 768 */
+  --logo-h: 36px;            /* mobile header, menu, footer; 44 from 1200; 48 from 1360 */
+
+  /* 10. Z-index */
+  --z-base: 1;
+  --z-header: 50;
+  --z-dropdown: 60;
+  --z-bookbar: 40;
+  --z-menu: 80;
+  --z-skip: 100;
+
+  /* 11. Motion (motion.md) */
+  --dur: 150ms;              /* colour/border/shadow, chevrons, arrow nudge */
+  --dur-menu: 240ms;         /* mobile menu slide */
+  --dur-flash: 1200ms;       /* targeted service tile highlight fade */
+  --dur-fade: 1200ms;        /* hero photo fade-in */
+  --dur-ambient: 22s;        /* hero zoom, one pass (alternate → 44 s cycle) */
+  --ease: ease-out;
+  --ease-soft: cubic-bezier(.22, .61, .36, 1);
+  --ease-ambient: cubic-bezier(.45, 0, .55, 1);
+  --zoom-to: 1.12;           /* hero zoom end scale (was 1.08 — round 1: more noticeable) */
+  --drift-x: -1.5%;          /* hero drift at the end of one zoom pass */
+  --drift-y: -1%;
+  --nudge: 4px;              /* arrow move on tile hover */
+
+  /* Motion package «mittel» (round 1, 01.12.2026 — clients/peratuso/3-build/motion.md)
+     Personality: calm, precise, architectural. No bounce, no overshoot, no spin. */
+  --dur-hover: 260ms;        /* tile lift, top line, arrow nudge */
+  --dur-reveal: 600ms;       /* fade-up of hero items, section heads, tiles */
+  --dur-line: 700ms;         /* H1 line mask */
+  --dur-mask: 700ms;         /* image clip-path reveals, signet roof */
+  --ease-reveal: cubic-bezier(.16, 1, .3, 1);   /* quick start, long quiet landing */
+  --ease-mask: cubic-bezier(.65, 0, .25, 1);    /* wipes: even, architectural */
+  --rise: 16px;              /* fade-up distance */
+  --lift: 4px;               /* tile hover lift */
+  --stagger: 60ms;           /* tiles/cards entering together */
+  --stagger-line: 70ms;      /* H1 lines */
+  --plx-frame: 10px;         /* portrait offset frame parallax, ± */
+  --band-over: 14%;          /* image band: extra image height above + below for parallax */
+  --sh-lift: 0 14px 32px -10px rgba(0, 32, 64, .16), 0 2px 6px rgba(0, 32, 64, .05);   /* softer, deeper hover shadow */
+}
+
+@media (min-width: 768px) {
+  :root { --orn-w: 40px; --orn-h: 32px; }
+}
+@media (min-width: 1200px) {
+  :root { --header-h: 88px; --logo-h: 44px; --bookbar-h: 0px; }
+}
+@media (min-width: 1360px) {
+  :root { --logo-h: 48px; }
+}
+
+/* Reduced motion: all token-driven motion collapses to 0; the hero zoom and
+   the tile flash are additionally wrapped in
+   @media (prefers-reduced-motion: no-preference) in component CSS. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms; --dur-menu: 0ms; --dur-flash: 0ms; --dur-fade: 0ms;
+    --dur-hover: 0ms; --dur-reveal: 0ms; --dur-line: 0ms; --dur-mask: 0ms;
+    --nudge: 0px; --lift: 0px; --rise: 0px; --plx-frame: 0px; --band-over: 0%;
+  }
+}
