@@ -122,6 +122,54 @@
     document.addEventListener('focusout', e => { if (e.target.matches('input, select, textarea')) syncBar(); });
   }
 
+  /* ---------- Back to top (design-system §14): docks above the footer bottom line,
+     hides where it would cover form, map, buttons or the focused element ---------- */
+  const footer = $('.footer');
+  const footBottom = $('.footer__bottom');
+  if (footer && footBottom) {
+    const top = document.createElement('button');
+    top.type = 'button'; top.className = 'totop';
+    top.setAttribute('aria-label', 'Nach oben scrollen');
+    top.innerHTML = '<svg class="ic ic--20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+    footer.appendChild(top);
+    const wide = matchMedia('(min-width: 1360px)');             // button sits outside the container
+    const guards = $$('.formcard, .map__fig, .map__card, main .btn, .header');
+    let shown = false, queued = false;
+    const update = () => {
+      queued = false;
+      const cs = getComputedStyle(top);
+      const base = parseFloat(cs.bottom), right = parseFloat(cs.right), w = top.offsetWidth, h = top.offsetHeight;
+      const dock = wide.matches ? 0 : Math.max(0, innerHeight - base - (footBottom.getBoundingClientRect().top - 12));
+      let show = scrollY > (shown ? 480 : 600) && !barState.menu;
+      const act = document.activeElement;
+      if (show && !top.matches(':focus-visible')) {
+        const x2 = document.documentElement.clientWidth - right + 8, x1 = x2 - w - 16;
+        const y2 = innerHeight - base - dock + 8, y1 = y2 - h - 16;
+        const hit = el => {
+          const r = el.getBoundingClientRect();
+          return r.width && r.height && r.left < x2 && r.right > x1 && r.top < y2 && r.bottom > y1;
+        };
+        const focused = act && act !== top && act !== document.body && act.matches(':focus-visible');
+        if (guards.some(hit) || (focused && hit(act))) show = false;
+        if (!matchMedia('(min-width: 1200px)').matches && act && act.matches('input, select, textarea')) show = false;
+      }
+      shown = show;
+      top.style.setProperty('--dock', dock + 'px');
+      top.classList.toggle('is-visible', show);
+    };
+    const req = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', req, { passive: true });
+    addEventListener('resize', req);
+    ['focusin', 'focusout'].forEach(ev => document.addEventListener(ev, req));
+    document.addEventListener('toggle', req, true);
+    top.addEventListener('click', () => {
+      const logo = $('.logo');
+      if (logo) logo.focus({ preventScroll: true });
+      scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' });
+    });
+    update();
+  }
+
   /* ---------- Hero zoom pause (WCAG 2.2.2) ---------- */
   const hero = $('#hero');
   const toggle = hero && $('.motion-toggle', hero);

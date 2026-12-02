@@ -612,6 +612,33 @@ button { font: inherit; }
   .footer__col--firma { grid-column: 11 / 13; }
 }
 
+/* ---------- Back to top (design-system §14, created by main.js) ---------- */
+/* no transition on transform: docking must follow the scroll without lag */
+.totop {
+  position: fixed; z-index: calc(var(--z-bookbar) - 1);
+  right: 20px; bottom: calc(var(--bookbar-h) + var(--sp-3) + env(safe-area-inset-bottom, 0px));
+  display: inline-flex; align-items: center; justify-content: center;
+  width: var(--tap); height: var(--tap); padding: 0;
+  background: var(--c-white); color: var(--c-navy);
+  border: var(--bw-strong) solid var(--c-navy); border-radius: var(--r-md); box-shadow: var(--sh-md);
+  cursor: pointer; opacity: 0; visibility: hidden;
+  transform: translate3d(0, calc(-1 * var(--dock, 0px)), 0);
+  transition: opacity var(--dur) var(--ease), visibility var(--dur),
+    background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.totop.is-visible { opacity: 1; visibility: visible; }
+@media (hover: hover) { .totop:hover { background: var(--c-navy); color: var(--c-white); } }
+.totop:active { background: var(--c-navy-dark); border-color: var(--c-navy-dark); color: var(--c-white); }
+.totop:focus-visible {
+  outline: var(--focus); outline-offset: var(--focus-offset);
+  box-shadow: 0 0 0 6px var(--c-white), var(--sh-md);
+}
+@media (min-width: 1200px) {
+  .totop { width: var(--btn-h-header); height: var(--btn-h-header); right: var(--sp-4); bottom: var(--sp-5); }
+}
+@media (min-width: 1360px) { .totop { right: var(--sp-5); } }
+@media print { .totop { display: none !important; } }
+
 /* ---------- Staging: text to be confirmed (?tbc=1) ---------- */
 .show-tbc .tbc { background: #FFF3C4; box-shadow: 0 0 0 2px #FFF3C4; outline: 1px dashed #B58100; }
 .show-tbc .tbc::after {
